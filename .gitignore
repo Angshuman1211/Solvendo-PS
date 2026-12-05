@@ -1,0 +1,19 @@
+# Solvendo's supplied data - their files, not mine to redistribute
+raw/
+
+# exploration and intermediate artefacts (pickles, candidate match files)
+scratch/
+
+# the submission archive is built from the tracked files, not a source
+*.zip
+
+# the raw session log is NOT here and must never be added:
+# ~/.claude/projects/.../*.jsonl contains unredacted personal context.
+# only prompt_history/transcript.md (redacted) is shareable.
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# the redaction denylist: names what it removes, so it stays local
+private_terms.txt
